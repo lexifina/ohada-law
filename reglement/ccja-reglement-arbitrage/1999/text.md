@@ -256,9 +256,9 @@ La Cour statue, au vu des observations du demandeur produites dans les trente (3
 
 Article 10 : Effets de la convention d’arbitrage
 
-10.1 Lorsque les parties sont convenues d’avoir recours à l’arbitrage de la Cour, elles se sou-mettent par là même aux dispositions du titre IV du Traité de l'OHADA, au présent règlement, au règlement intérieur de la Cour, à leurs annexes et au barème des frais d’arbitrage, dans leur rédaction en vigueur à la date de l’introduction de la procédure d’arbitrage indiquée à l’article 5 ci-dessus.
+10.1 Lorsque les parties sont convenues d’avoir recours à l’arbitrage de la Cour, elles se soumettent par là même aux dispositions du titre IV du Traité de l'OHADA, au présent règlement, au règlement intérieur de la Cour, à leurs annexes et au barème des frais d’arbitrage, dans leur rédaction en vigueur à la date de l’introduction de la procédure d’arbitrage indiquée à l’article 5 ci-dessus.
 
-12.4 Les délais fixés par le présent règlement ou par la Cour en application du présent règlement ou de son règlement intérieur, commen-cent à courir le jour suivant celui où la notification ou la communication est considérée comme faite aux termes du paragraphe précédent.
+12.4 Les délais fixés par le présent règlement ou par la Cour en application du présent règlement ou de son règlement intérieur, commencent à courir le jour suivant celui où la notification ou la communication est considérée comme faite aux termes du paragraphe précédent.
 
 Lorsque, dans le pays où la notification ou la communication a été considérée comme faite à une certaine date, le jour suivant celle-ci est un jour férié ou non ouvrable, le délai commence à courir le ler jour ouvrable suivant.
 
