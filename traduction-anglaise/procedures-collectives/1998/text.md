@@ -28,11 +28,11 @@ Section 1 - Constitution of the body of creditors and suspensive effects .......
 
 CHAPTER V RECEIVERSHIP AND LIQUIDATION PROCEEDINGS SOLUTIONS......395
 
-Section 1 – Receivership proceedings solution.......................................................................395 Subsection 1 – Formation of composition with creditors......................................................395 Subsection 2 - Composition agreement involving partial transfer of assets..........................399 Subsection 3 – Effects and enforcement of the composition agreement ...............................400 Subsection 4 – Resolution and cancellation of the composition agreement..........................402 Subsection 5 – Initiation of a second collective proceeding..................................................403 Section 2 – Liquidation proceedings solution.........................................................................404 Subsection 1 – Sale of assets .................................................................................................404 Paragraph 1 – Common provisions relating to the sale of immovable property.....................405 Paragraph 2 – Special provisions relating to the sale of seized immovable property.............406 Paragraph 3 - Special provisions relating to the sale of immovable property by way of award...........407 Paragraph 4 – Special provisions relating to the sale of immovable property by private contract....................................................................................................................................408
+Section 1 – Receivership proceedings solution.......................................................................395 Sub-section 1 – Formation of composition with creditors......................................................395 Sub-section 2 - Composition agreement involving partial transfer of assets..........................399 Sub-section 3 – Effects and enforcement of the composition agreement ...............................400 Sub-section 4 – Resolution and cancellation of the composition agreement..........................402 Sub-section 5 – Initiation of a second collective proceeding..................................................403 Section 2 – Liquidation proceedings solution.........................................................................404 Sub-section 1 – Sale of assets .................................................................................................404 Paragraph 1 – Common provisions relating to the sale of immovable property.....................405 Paragraph 2 – Special provisions relating to the sale of seized immovable property.............406 Paragraph 3 - Special provisions relating to the sale of immovable property by way of award...........407 Paragraph 4 – Special provisions relating to the sale of immovable property by private contract....................................................................................................................................408
 
 VI Paragraph 5 – Total transfer of assets .....................................................................................408
 
-Paragraph 6 – Effects of the sale of assets ..............................................................................409 Subsection 2 - Clearing of the debts......................................................................................409 Subsection 3 – Close of the union..........................................................................................411 Section 3 – Closure resulting from inadequacy of assets........................................................411 Section 4 – Closure resulting from the extinguishment of debts ............................................412
+Paragraph 6 – Effects of the sale of assets ..............................................................................409 Sub-section 2 - Clearing of the debts......................................................................................409 Sub-section 3 – Close of the union..........................................................................................411 Section 3 – Closure resulting from inadequacy of assets........................................................411 Section 4 – Closure resulting from the extinguishment of debts ............................................412
 
 CHAPTER VI SPECIAL PROVISIONS RELATING TO THE MANAGEMENT OF INCORPORATED COMPANIES ..........................................................................................413
 
@@ -1260,7 +1260,7 @@ Section I
 
 The Receivership Solution
 
-Subsection I
+Sub-section I
 
 Formation of Composition Agreement with Credits
 
@@ -1384,7 +1384,7 @@ Where the liquidation is ordered against the company, the company assets shall r
 
 VI granted shall be excluded from the composition which may contain the commitment to pay a dividend only on assets outside the company’s assets. A member who has obtained a special scheme of composition shall be discharged of all obligations resulting from the debts of the company as long as he has paid the promised dividends.
 
-Subsection II
+Sub-section II
 
 Composition Agreement comprising partial transfer of assets
 
@@ -1426,7 +1426,7 @@ The preferential rights of creditors with special secured debt on the price of p
 
 Where the price is not paid in full, the debtor shall choose between the cancellation of the transfer and the implementation of the guarantee provided for in Article 132 (2) above.
 
-Subsection III
+Sub-section III
 
 Effects and Execution of the Composition Agreement
 
@@ -1470,7 +1470,7 @@ The Controller shall forward to the President of the competent court at the end 
 
 The Controller shall hold an insurance policy covering his civil liability; he shall show proof of such policy to the President of the competent court.
 
-Subsection IV
+Sub-section IV
 
 Termination and annulment of the preventive composition agreement or the recovery composition agreement
 
@@ -1526,7 +1526,7 @@ Article 143
 
 Any act done by the debtor during the period between the time when the composition agreement is approved and the time when it is cancelled or annulled may exceptionally be declared not binding where there is fraud with respect to the rights of creditors; only the said creditors can plead the said fraud.
 
-Subsection V
+Sub-section V
 
 Initiation of a second collective proceeding
 
@@ -1554,7 +1554,7 @@ Unless that has already done within the framework of Article 124 above, the Bank
 
 The Bankruptcy Trustee shall draw up the list of claims even where it appears to him that the proceeds of sale of assets will be absorbed completely by court charges and preferential claims.
 
-Subsection I
+Sub-section I
 
 Sale of assets
 
@@ -1742,7 +1742,7 @@ The effects of a bulk sale shall be those defined by Article 133 above.
 
 The Bankruptcy Trustee shall have the responsibility to proceed with the formalities necessary for the cancellation of security registrations.
 
-Subsection II
+Sub-section II
 
 Payment of debts VI
 
@@ -1814,7 +1814,7 @@ The Bankruptcy Trustee shall draw up every six months a report on the state of t
 
 The Bankruptcy Trustee shall always update the debtor on the liquidation operations.
 
-Subsection III
+Sub-section III
 
 End of the Union of creditors
 
