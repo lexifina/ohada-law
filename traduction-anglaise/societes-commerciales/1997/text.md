@@ -62,7 +62,7 @@ Sub paragraph 1 - Transfer between members......................................
 
 CHAPTER 2 MANAGEMENT..............................................................................................180
 
-Section 1 Organization of Management..................................................................................180 Subsection 1 Appointment of Managers .................................................................................180 Subsection 2 Term of Office ...................................................................................................180 Subsection 3 Remuneration ....................................................................................................180 Subsection 4 Removal from office ........................................................................................181 Subsection 5 Resignation........................................................................................................181 Section 2 Powers of Managers................................................................................................182 Section 3 Liability of Managers..............................................................................................182
+Section 1 Organization of Management..................................................................................180 Subsection 1 Appointment of Managers .................................................................................180 Subsection 2 Term of Office ...................................................................................................180 Subsection 3 Remuneration ....................................................................................................180 Sub-section 4 Removal from office ........................................................................................181 Subsection 5 Resignation........................................................................................................181 Section 2 Powers of Managers................................................................................................182 Section 3 Liability of Managers..............................................................................................182
 
 CHAPTER 3 COLLECTIVE DECISIONS OF MEMBERS .................................................182
 
@@ -2590,7 +2590,7 @@ TRANSACTIONS RELATING TO COMPANY SHARES
 
 Section 1 Transfer of company shares
 
-Subsection 1 Share transfers inter vivos
+Sub-section 1 Share transfers inter vivos
 
 Paragraph 1 Form of transfer
 
@@ -2640,7 +2640,7 @@ ARTICLE 320
 
 Where, upon expiry of the time limit set in the preceding article, none of the solutions provided for in paragraphs 4 and 5 of the said article are implemented, the transferor member may freely carry out the transfer initially planned or, where he deems it preferable, abandon the transfer and keep his shares.
 
-Subsection 2 Transfer due to death
+Sub-section 2 Transfer due to death
 
 ARTICLE 321
 
@@ -2666,7 +2666,7 @@ CHAPTER 2 MANAGEMENT
 
 Section 1 Organization of management
 
-Subsection 1 Appointment of managers
+Sub-section 1 Appointment of managers
 
 ARTICLE 323
 
@@ -2674,19 +2674,19 @@ A private limited company shall be managed by one or more natural persons, irres
 
 They shall be appointed by the members in the Articles of Association or in a subsequent instrument. In the latter case, unless a provision in the Articles of Association requires a bigger majority, the decision shall be taken by a majority of the members holding more than half of the registered capital.
 
-Subsection 2 Term of office
+Sub-section 2 Term of office
 
 ARTICLE 324
 
 In the absence of provisions in the Articles of Association, the manager(s) shall be appointed for four years. Their term of office shall be renewable.
 
-Subsection 3 Remuneration
+Sub-section 3 Remuneration
 
 ARTICLE 325
 
 The duties of manager shall be gratuitous or shall be remunerated under the conditions laid down in the Articles of Association or in a collective decision of the members.
 
-The determination of the remuneration shall not be subject to the scheme of regulated agreements provided for in Articles 350 et seq. of this Uniform Act. Subsection 4 Removal from office
+The determination of the remuneration shall not be subject to the scheme of regulated agreements provided for in Articles 350 et seq. of this Uniform Act. Sub-section 4 Removal from office
 
 ARTICLE 326
 
@@ -2694,7 +2694,7 @@ Whether appointed in the Article of Association or not, a Manager may be removed
 
 Furthermore, the manager may at the instance of any member and upon good cause shown, be removed from office by the court in charge of commercial matters within whose jurisdiction the company’s registered office is situated .
 
-Subsection 5
+Sub-section 5
 
 Resignation
 
@@ -2754,7 +2754,7 @@ Section 1
 
 Organization of collective decisions
 
-Subsection 1 General principles
+Sub-section 1 General principles
 
 Paragraph 1 Conditions
 
@@ -2784,7 +2784,7 @@ A member may not vote through a proxy for part of his shares and in person for t
 
 All provisions contrary to the provisions of Articles 334 and 335 of this Uniform Act and to those of this article shall be disregarded.
 
-Subsection 2
+Sub-section 2
 
 Convening of general meetings
 
@@ -2822,7 +2822,7 @@ ARTICLE 339
 
 Any meeting convened improperly may be annulled. However, the action for annulment shall be inadmissible where all the members were present or represented.
 
-IV Subsection 3
+IV Sub-section 3
 
 Consultations in writing
 
@@ -2832,13 +2832,13 @@ Where consultations is in writing, the text of the proposed draft resolutions as
 
 The members shall have a minimum period of fifteen days from the date of reception of the draft resolutions to express their opinion.
 
-Subsection 4 Chairing meetings
+Sub-section 4 Chairing meetings
 
 ARTICLE 341
 
 The general meeting of members shall be chaired by the manager or one of the managers. Where none of the managers is a member, the meeting shall be chaired by a member, present and consenting, who holds the majority of company shares and, in case of equality, by the eldest member.
 
-Subsection 5 Minutes of meetings
+Sub-section 5 Minutes of meetings
 
 ARTICLE 342
 
@@ -2854,13 +2854,13 @@ Copies or extracts of the minutes of the members’ deliberations shall be valid
 
 Section 2 Members’ rights
 
-Subsection 1 Principle
+Sub-section 1 Principle
 
 ARTICLE 344
 
 The members shall have the right to be permanently informed on the affairs of the company. Prior to the holding of general meetings, they shall have the right to be served with company documents.
 
-Subsection 2
+Sub-section 2
 
 The right to be served company documents
 
@@ -2880,7 +2880,7 @@ A member may, at any time, also obtain copies of the documents listed in paragra
 
 Any clause contrary to the provisions of this article shall be disregarded.
 
-Subsection 3 Right to dividend
+Sub-section 3 Right to dividend
 
 ARTICLE 346
 
@@ -2902,7 +2902,7 @@ IV amendment of the Articles of Association.
 
 Where the company is a sole proprietorship, the provisions of Articles 558 to 561 of the Uniform Act, excluding those of the second paragraphs of Articles 558 and 559 below, shall apply. The provisions of this Chapter which are not contrary hereto shall also apply.
 
-Subsection 1
+Sub-section 1
 
 The ordinary annual general meeting
 
@@ -2924,7 +2924,7 @@ Failure to attain this majority, and except otherwise stipulated by the Articles
 
 However, in all cases, managers may not be removed except by an absolute majority.
 
-Subsection 2
+Sub-section 2
 
 Agreements between the company and one of its managers
 
@@ -3004,7 +3004,7 @@ ARTICLE 357
 
 Extraordinary collective decisions shall have as subject matter the amendment of the Articles of Association.
 
-Where the company is a sole proprietorship, the provisions of Articles 558 to 561 of this Uniform Act shall apply, save those of the second paragraphs of Articles 558 and 559. The provisions of this chapter which are not contrary hereto shall also apply. Subsection 1
+Where the company is a sole proprietorship, the provisions of Articles 558 to 561 of this Uniform Act shall apply, save those of the second paragraphs of Articles 558 and 559. The provisions of this chapter which are not contrary hereto shall also apply. Sub-section 1
 
 General rules relating to voting by members
 
@@ -3026,7 +3026,7 @@ A unanimous decision shall be required in the following cases:
 
 3°) transferring the company’s registered office to a State other than a State Party.
 
-Subsection 2
+Sub-section 2
 
 Decisions relating to a variation of capital
 
@@ -3128,7 +3128,7 @@ Where the managers or the auditor cannot cause a decision to be taken, or where 
 
 The same shall apply where the shareholders’ equity is not reconstituted within the prescribed time limit.
 
-The action shall be extinguished where the grounds for winding up the company have ceased to exist by the date the competent court is to rule on the merits of the case. Subsection 3
+The action shall be extinguished where the grounds for winding up the company have ceased to exist by the date the competent court is to rule on the merits of the case. Sub-section 3
 
 Transformation of the company
 
@@ -3156,7 +3156,7 @@ Section 1
 
 Appointment of an auditor
 
-Subsection 1 Companies concerned
+Sub-section 1 Companies concerned
 
 ARTICLE 376
 
@@ -3168,11 +3168,11 @@ Private limited companies whose registered capital exceeds ten million (10 000 0
 
 For other private limited companies which do not fulfil these criteria, the appointment of an auditor shall be optional. However, one or more members controlling at least one-tenth (1/10) of the registered capital may apply to the court for the appointment of an auditor.
 
-Subsection 2 The auditor
+Sub-section 2 The auditor
 
 ARTICLE 377
 
-The auditor shall be chosen under the conditions laid down in Articles 694 et seq. of this Uniform Act. Subsection 3
+The auditor shall be chosen under the conditions laid down in Articles 694 et seq. of this Uniform Act. Sub-section 3
 
 Incompatibilities
 
@@ -3186,7 +3186,7 @@ The following persons may not be appointed auditor:
 
 3°) persons receiving from the company or from its managers periodic payments of any type, as well as their spouses.
 
-Subsection 4
+Sub-section 4
 
 Term of office of the auditor IV
 
@@ -3688,7 +3688,7 @@ ARTICLE 434
 
 The resignation or dismissal of a director shall be entered in the Trade and Personal Property Rights Register.
 
-Subsection 2
+Sub-section 2
 
 Powers of the board of directors
 
@@ -3842,7 +3842,7 @@ ARTICLE 452
 
 The board of directors shall adopt the summary financial statements and the progress report of the company which shall be submitted to the ordinary general meeting for approval.
 
-Subsection 3
+Sub-section 3
 
 Functioning of the board of directors
 
@@ -4092,7 +4092,7 @@ ARTICLE 484
 
 The board of directors may dismiss its chairperson at any time. Any provision to the contrary shall be void.
 
-Subsection 2
+Sub-section 2
 
 General Manager
 
@@ -6862,7 +6862,7 @@ ARTICLE 846
 
 The provisions of this section shall apply to companies whose shares are all or partially listed on the stock exchange of one or more State Parties.
 
-Subsection 1
+Sub-section 1
 
 Annual publicity
 
@@ -6888,7 +6888,7 @@ Companies whose shares are listed on the stock exchange shall publish in a newsp
 
 However, where these are exactly identical to those published in pursuance of Article 765 of this Uniform Act, only one notice making reference to the first publication and bearing the attestation of the auditor shall be published in a newspaper empowered to publish legal notices.
 
-Subsection 2
+Sub-section 2
 
 Publicity at the end of the first semester
 
@@ -6910,7 +6910,7 @@ ARTICLE 852
 
 Companies drawing up consolidated summary financial statements shall be required to publish their tables of trading operations and balance sheet and their half-yearly reports in consolidated form accompanied by an attestation from the auditor on the authenticity of the information provided.
 
-Subsection 3
+Sub-section 3
 
 Publicity - Subsidiaries of listed companies
 
