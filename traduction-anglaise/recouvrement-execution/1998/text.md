@@ -54,7 +54,7 @@ Section I Private Sale .........................................................
 
 CHAPTER IV INCIDENTAL CLAIMS RELATING TO ATTACHMENT ..........................468
 
-Section I Opposition by Creditors......................................................................................468 Section II Disputes relating to Attached Property..............................................................470 Subsection 1 Disputes relating to Ownership ..............................................................470 Subsection 2 Disputes relating to Distrainability. ........................................................471 Section III Disputes relating to the Validity of the Attachment .........................................471
+Section I Opposition by Creditors......................................................................................468 Section II Disputes relating to Attached Property..............................................................470 Sub-section 1 Disputes relating to Ownership ..............................................................470 Sub-section 2 Disputes relating to Distrainability. ........................................................471 Section III Disputes relating to the Validity of the Attachment .........................................471
 
 CHAPTER V SPECIAL PROVISIONS RELATING TO ATTACHMENT OF
 
@@ -1224,7 +1224,7 @@ ARTICLE 139
 
 No application relating to ownership or inalienability shall obstruct the attachment process; it may suspend the process in relation to the property in dispute.
 
-Subsection 1
+Sub-section 1
 
 Disputes relating to Ownership
 
@@ -1246,7 +1246,7 @@ The application for diversion shall no longer be admissible after the sale of th
 
 However, a third party recognised as owner of property already sold may, up to the time of distribution of the proceeds of sale, divert the price of the property from which costs has not been deducted.
 
-Subsection 2
+Sub-section 2
 
 Disputes relating to Distrainability
 
