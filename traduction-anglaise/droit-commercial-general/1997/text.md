@@ -1126,11 +1126,11 @@ Unless otherwise stipulated in the lease, any total or partial sub lease shall b
 
 Where the sublease is authorised, the lessor shall be notified of the same in any written form.
 
-In the absence of such written notification, the sublease shall not be binding on him.
+In the absence of such written notification, the sub-lease shall not be binding on him.
 
 ARTICLE 90
 
-Where the rent payable under any total or partial sublease is higher than the rent payable under the main lease, the lessor shall have the right to ask for a corresponding increase in the rent payable under the main lease; failing an agreement between the parties, the amount of such increase shall be fixed by the competent court taking into consideration the information referred to in Article 85 above.
+Where the rent payable under any total or partial sub-lease is higher than the rent payable under the main lease, the lessor shall have the right to ask for a corresponding increase in the rent payable under the main lease; failing an agreement between the parties, the amount of such increase shall be fixed by the competent court taking into consideration the information referred to in Article 85 above.
 
 CHAPTER VI
 
@@ -1194,7 +1194,7 @@ ARTICLE 98
 
 The sub-lessee may request the principal lessee to renew his lease depending on the rights granted to the lessee by the lessor. Such rights shall be subject to the provisions of Articles 91 to 94 and 95 (1) of this Uniform Act.
 
-The lessor shall be notified of the renewal of the sublease under the same conditions as the sublease he had initially authorised.
+The lessor shall be notified of the renewal of the sub-lease under the same conditions as the sub-lease he had initially authorised.
 
 ARTICLE 99
 
