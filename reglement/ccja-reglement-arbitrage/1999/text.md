@@ -262,7 +262,7 @@ Article 10 : Effets de la convention d’arbitrage
 
 Lorsque, dans le pays où la notification ou la communication a été considérée comme faite à une certaine date, le jour suivant celle-ci est un jour férié ou non ouvrable, le délai commence à courir le ler jour ouvrable suivant.
 
-Les jours fériés et les jours non ouvrables sont compris dans le calcul des délais et ne rallon-gent pas ceux-ci.
+Les jours fériés et les jours non ouvrables sont compris dans le calcul des délais et ne rallongent pas ceux-ci.
 
 Si le dernier jour du délai imparti est un jour férié ou jour non ouvrable dans le pays où la notification ou la communication a été considérée comme faite, le délai expire à la fin du ler jour ouvrable suivant.
 
@@ -376,7 +376,7 @@ Article 22 : Sentence arbitrale
 
 Si trois arbitres ont été désignés, la sentence est rendue à la majorité. A défaut de majorité, le Président du tribunal arbitral statuera seul. La sentence est alors signée, selon le cas, par les trois membres du tribunal arbitral, ou par le Président seul. :
 
-Au cas où la sentence a été rendue à la majorité, le refus de signature de l’arbitre minori-taire n’affecte pas la validité de la sentence.
+Au cas où la sentence a été rendue à la majorité, le refus de signature de l’arbitre minoritaire n’affecte pas la validité de la sentence.
 
 22.4 Tout membre du tribunal arbitral peut remettre au Président de celui-ci son opinion particulière pour être jointe à la sentence.
 
@@ -456,7 +456,7 @@ Elle ne peut être fondée que sur un ou plusieurs des motifs énumérés ci-apr
 
 29.4 La Cour instruit la cause et statue dans les conditions prévues par son règlement de procédure.
 
-29.5 Si la Cour refuse la reconnaissance et l’autorité de chose jugée à la sentence qui lui est défé-rée, elle annule la sentence.
+29.5 Si la Cour refuse la reconnaissance et l’autorité de chose jugée à la sentence qui lui est déférée, elle annule la sentence.
 
 Elle évoque et statue au fond si les parties en ont fait la demande.
 
