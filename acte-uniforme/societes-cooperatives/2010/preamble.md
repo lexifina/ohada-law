@@ -1,0 +1,93 @@
+# Acte uniforme relatif au droit des sociétés coopératives: opening text
+
+ACTE UNIFORME RELATIF AU DROIT DES SOCIETES COOPERATIVES
+
+Adopté le 15 décembre 2010 à Lomé
+
+S O M M A I R E
+
+Pages
+
+CHAPITRE PRÉLIMINAIRE : CHAMP D'APPLICATION DE L'ACTE UNIFORME 3
+
+PARTIE I : DISPOSITIONS GENERALES SUR LA SOCIETE COOPERATIVE
+
+Titre 1 : Constitution de la société coopérative
+
+Chapitre 1 : Définition de la société coopérative et principes coopératifs Chapitre 2 : Qualité d'associé 5
+
+Chapitre 3 : Statuts et règlement intérieur
+
+Chapitre 4 : Registre des Sociétés Coopératives - Immatriculation -
+
+Personnalité Juridique
+
+Titre 2 : Fonctionnement de la société coopérative 28
+
+Chapitre 1 : Pouvoirs des dirigeants sociaux – Principes généraux
+
+Chapitre 2 : Assemblée Générale - Principes généraux
+
+Chapitre 3 : Etats financiers de synthèse annuels, affectation du résultat Chapitre 4 : Procédures de contrôle préventif 33 Titre 3 : Action en responsabilité civile contre les dirigeants
+
+34 de la société coopérative
+
+Chapitre 1 : Action individuelle
+
+Chapitre 2 : Action sociale 35
+
+Titre 4 : Liens de droit entre les sociétés coopératives Chapitre 1 : Unions – Fédérations – Confédération – Réseaux Titre 5 : Transformation de la société coopérative Titre 6 : Fusion - Scission
+
+Titre 7 : Dissolution - Liquidation de la société coopérative
+
+Chapitre 1 : Dissolution de la société coopérative
+
+Chapitre 2 : Liquidation de la société coopérative
+
+Titre 8 : Nullité de la société coopérative et des actes sociaux
+
+PARTIE 2 : DISPOSITIONS PARTICULIERES AUX DIFFERENTES
+
+CATEGORIES DE SOCIETES COOPERATIVES
+
+Titre 1 : Société coopérative simplifiée
+
+Chapitre 1 : Constitution
+
+Chapitre 2 : Fonctionnement de la société coopérative simplifiée
+
+Chapitre 3 : Fusion - scission
+
+Chapitre 4 : Dissolution de la société coopérative simplifiée
+
+Titre 2 : Société coopérative avec conseil d’administration Chapitre 1 : Constitution de la société coopérative avec conseil
+
+64 d’administration
+
+Chapitre 2 : Administration et direction de la société coopérative avec
+
+69 conseil d’administration
+
+Chapitre 3 : Assemblée générale Chapitre 4 : Dissolution des sociétés coopératives avec conseil
+
+88 d'administration
+
+Chapitre 5 : Responsabilité
+
+Chapitre 6 : Dispositions relatives aux parts sociales
+
+PARTIE 3 : DISPOSITIONS PENALES
+
+PARTIE 4 : DISPOSITIONS DIVERSES, TRANSITOIRES ET FINALES
+
+Le Conseil des Ministres de l’Organisation pour l’Harmonisation en Afrique du Droit des Affaires (OHADA),
+
+-Vu le Traité relatif à l’harmonisation du droit des affaires en Afrique, signé à Port Louis le 17 octobre 1993, tel que révisé à Québec le 17 octobre 2008, notamment en ses articles 2, 5 à 10 ;
+
+-Vu le rapport du Secrétariat Permanent et les observations des Etats Parties ;
+
+-Vu l’avis N°02/2009/AU en date du 08 décembre 2009 de la Cour Commune de Justice et d’Arbitrage ;
+
+Après en avoir délibéré, adopte le présent Acte uniforme à l’unanimité des représentants des Etats Parties présents et votants.
+
+CHAPITRE PRELIMINAIRE : CHAMP D'APPLICATION
