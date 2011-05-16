@@ -6,7 +6,7 @@ ORGANISATION DES SÛRETÉS
 
 Adopté le 15 décembre 2010 à Lomé
 
-S O M M A I R E
+SOMMAIRE
 
 Pages
 
