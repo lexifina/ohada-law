@@ -18,7 +18,7 @@ Section 1 - Formation du cautionnement 6 Section 2 - Modalités du cautionnement
 
 CHAPITRE 2 - GARANTIE ET CONTRE-GARANTIE AUTONOMES 13
 
-Section 1 - Formation des garantie et contregarantie autonomes 13 Section 2 - Effets des garantie et contregarantie autonomes 14
+Section 1 - Formation des garantie et contre-garantie autonomes 13 Section 2 - Effets des garantie et contre-garantie autonomes 14
 
 TITRE 2 - SÛRETES MOBILIERES 16 CHAPITRE 1 - INSCRIPTION DES SÛRETÉS MOBILIÈRES AU REGISTRE DU COMMERCE ET DU CRÉDIT MOBILIER 16 CHAPITRE 2 - DROIT DE RÉTENTION 22 CHAPITRE 3 - PROPRIÉTÉ RETENUE OU CÉDÉE A TITRE DE GARANTIE 23
 
