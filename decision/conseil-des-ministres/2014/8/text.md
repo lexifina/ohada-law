@@ -122,7 +122,7 @@ La Charte, partie intégrante du Manuel des procédures administratives, financi
 
 Toute mise à jour doit faire l'objet d’une validation suivant les étapes ci — après :
 
-OUTILS DE L'AUDIT INTERNE
+17 OUTILS DE L'AUDIT INTERNE
 
 CHARTE D'AL
 
