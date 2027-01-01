@@ -10,7 +10,7 @@
 | --- | ---: |
 | text recognition (Tesseract 5.4) of the published scan | 20 |
 | text layer of the published PDF | 11 |
-| text of the official publication | 10 |
+| text of the official publication | 11 |
 | the published web page | 3 |
 
 Each commit's `Source:` is the publisher's address for the act.

@@ -4,7 +4,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 | Folder | What it holds | Acts |
 | --- | --- | ---: |
-| `decision/` | decisions of the Council of Ministers and of the Court | 17 |
+| `decision/` | decisions of the Council of Ministers and of the Court | 18 |
 | `acte-uniforme/` | uniform acts in French, by subject and year of adoption | 10 |
 | `traduction-anglaise/` | English editions of uniform acts and rules, published by OHADA | 7 |
 | `reglement/` | regulations of the Council of Ministers and procedural rules of the Court | 6 |
@@ -12,7 +12,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 Each act is one commit, credited to the act and dated by the day it took effect. 1 of the acts have ended: a second commit marks the day after the last day in force and leaves a short note in the folder. To read an act on a day: `python tools/on.py 2011-05-16 acte-uniforme/suretes/1997`.
 
-Language: French (37), English (7).
+Language: French (38), English (7).
 
 ## Limits of this record
 
@@ -21,5 +21,5 @@ Language: French (37), English (7).
 - The accounting act of 2017 is given without the accounting system annexed to it, some 1,190 pages of tables.
 - The English edition of the accounting act of 2000 is left out because the published file breaks off at article 34.
 - Appointments and staff decisions are left out.
-- 29 known acts are left out, each with the reason, in `data/pending.json`.
+- 28 known acts are left out, each with the reason, in `data/pending.json`.
 - 20 acts were read, whole or in part, from scans by text recognition and can hold reading errors. Each commit's `Text-source:` says so.
